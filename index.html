@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- tailwind -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- favicon -->
+  <link rel="icon" type="icon/png"
+    href="https://as2.ftcdn.net/v2/jpg/02/40/77/87/1000_F_240778787_MCHAVaEKiDZcMmMsgElqSiGmgXrQ2l7F.jpg">
+</head>
+<body class="bg-gray-100 bg-[url('https://images.pexels.com/photos/22860460/pexels-photo-22860460.jpeg?cs=srgb&dl=pexels-raybilcliff-22860460.jpg&fm=jpg')] bg-cover bg-no-repeat bg-center min-h-screen flex items-center justify-center">
+
+  <div class="w-[400px] bg-[#000000a8] rounded-2xl shadow-lg text-white p-6">
+    <!-- Search -->
+    <div class="search flex justify-center gap-2 mb-6">
+      <input type="text" placeholder="Enter city name"
+        class="border border-gray-300 rounded-lg px-3 py-2 w-full text-white focus:outline-none">
+      <button class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded-lg text-white">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </div>
+
+    <!-- Weather Info -->
+<div class="text-center text-white">
+  <h1 class="city text-2xl font-bold mb-2">City</h1>
+  <p class="temp text-4xl font-semibold mb-1">--°C</p>
+  <p class="description capitalize text-lg text-gray-200 mb-4">--</p>
+
+  <div class="flex justify-around mt-6">
+    <div class="flex flex-col items-center">
+      <i class="fa-solid fa-water text-blue-300 text-2xl"></i>
+      <p class="humidity mt-2">--%</p>
+      <span class="text-sm">Humidity</span>
+    </div>
+    <div class="flex flex-col items-center">
+      <i class="fa-solid fa-wind text-gray-300 text-2xl"></i>
+      <p class="wind mt-2">-- km/h</p>
+      <span class="text-sm">Wind</span>
+    </div>
+  </div>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
